@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Портфоліо — Станіслав Чурута</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Станіслав Чурута</h1>
+        <nav aria-label="Головна навігація">
+            <ul>
+                <li><a href="#about">Про мене</a></li>
+                <li><a href="#skills">Навички</a></li>
+                <li><a href="#projects">Проєкти</a></li>
+                <li><a href="#contacts">Контакти</a></li>
+            </ul>
+        </nav>
+        <div class="header-actions">
+            <button id="theme-toggle" type="button">Змінити тему</button>
+            <button id="open-modal" type="button">Контакти</button>
+        </div>
+    </header>
+
+    <main>
+        <section id="about">
+            <h2>Про мене</h2>
+            <p>Студент, вивчаю вебтехнології, семантичну верстку, адаптивний дизайн, доступність WCAG та інтерактивний JavaScript.</p>
+        </section>
+
+        <section id="skills">
+            <h2>Навички</h2>
+            <p>HTML5, CSS3, Flexbox, CSS Grid, типографіка (rem, clamp), доступність (WCAG), JavaScript (DOM, події, валідація), Git та GitHub.</p>
+        </section>
+
+        <section id="projects">
+            <h2>Проєкти</h2>
+            <ul id="projects-list"></ul>
+            <div class="projects-container">
+                <article class="project-card">
+                    <h3>Мій перший сайт</h3>
+                    <p>Базова HTML-сторінка та публікація проєкту на GitHub Pages.</p>
+                </article>
+                <article class="project-card">
+                    <h3>Адаптивна сітка</h3>
+                    <p>Mobile First інтерфейс із Flexbox-навігацією та CSS Grid.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="contacts">
+            <h2>Контакти</h2>
+            <p>Email: <a href="mailto:churuta.stanislav1123@vu.cdu.edu.ua">churuta.stanislav1123@vu.cdu.edu.ua</a></p>
+            <p>GitHub: <a href="https://github.com/churutastanislav1123">churutastanislav1123</a></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Станіслав Чурута</p>
+    </footer>
+
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <button id="close-modal" type="button">Закрити</button>
+            <form id="contact-form">
+                <label for="user-name">Ваше ім'я</label>
+                <input type="text" id="user-name" placeholder="Наприклад, Олена">
+                <button type="submit">Надіслати</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
